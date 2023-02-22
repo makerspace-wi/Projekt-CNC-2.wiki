@@ -1,8 +1,10 @@
 Welcome to the Projekt-CNC2-Holzfraese wiki!
 
 # Typischer Fräsprojekt Ablauf
+## [Zubehör Box aus ToolsLocker holen](#ToolsLocker)
 
-* [Zubehör Box aus ToolsLocker holen](#ToolsLocker)
+## [Aufbau](Aufbau)
+
 * Fräse einschalten und mit RFID-Chip anmelden
    * [Einschalten](#Einschalten)
    * [Einloggen](#Freigabe-mit-RFID-Chip)
