@@ -1,8 +1,6 @@
 # Typischer Fräsprojekt Ablauf
 ## [Zubehör Box aus ToolsLocker holen](#ToolsLocker)
 
-## [Aufbau](Aufbau)
-
 * Fräse einschalten und mit RFID-Chip anmelden
    * [Einschalten](#Einschalten)
    * [Einloggen](#Freigabe-mit-RFID-Chip)
