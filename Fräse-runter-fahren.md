@@ -1,5 +1,5 @@
 <ol>
-  <li>Referenzfahrt ausführen - es wird der Maschinennullpunkt ermittelt [Grundposition der Fräse](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Estlcam_Referenz.jpg)</li>
+  <li>Referenzfahrt ausführen - es wird der Maschinennullpunkt ermittelt</li> [Grundposition der Fräse](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Estlcam_Referenz.jpg)
   <li>Programm Estlcam CNC-Steuerung schließen</li>  
   <li>PC herunterfahren</li>
   <li>Computer-Maus ausschalten</li>
