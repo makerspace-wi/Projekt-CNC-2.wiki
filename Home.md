@@ -12,7 +12,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Z-Achse nullen](../wiki/Z-Nullpunkt)
 * Absauge einschalten
 * Fräsvorgang starten<br><br>
-* Fräse runter fahren (ausschalten)
+* [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
 
 
 * [Referenzfahrt ausführen](doc/Estlcam_Referenz.jpg)
