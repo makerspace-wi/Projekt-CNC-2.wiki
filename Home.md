@@ -8,10 +8,8 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Werkstück auf Arbeitsfläche einspannen](../wiki/Werkstück-einspannen)
 * [Spindelgeschwindigkeit einstellen](../wiki/Spindelgeschwindigkeit)
 
-* Zu verarbeitende File mit Estlcam CNC-Steuerung öffnen
-  * [USB-Stick mit File einstecken](#Datenträger-einstecken)
-  * zu bearbeitende File auswählen (Estlcam Bildschirm rechts/oben)
-  * [Bildschirmdarstellung](doc/Estlcam_Codeanzeige.jpg)
+* Projekt-File mit Estlcam CNC-Steuerung öffnen
+
 * Nullpunkt anfahren und Achsen 'nullen'
     * Fräser manuell direkt über dem Werkstücknullpunkt positionieren - der Fräser muss nicht das Werkstück berühren
     * Alle Achsen NULLEN - z.B. mit mittlerer Maus-Taste oder in der Estlcam Kommandozeile mit Befehl 'Null' 
