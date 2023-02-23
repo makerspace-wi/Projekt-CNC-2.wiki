@@ -8,7 +8,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Werkstück auf Arbeitsfläche einspannen](../wiki/Werkstück-einspannen)
 * [Spindelgeschwindigkeit einstellen](../wiki/Spindelgeschwindigkeit)
 * [Projekt-File mit Estlcam CNC-Steuerung öffnen](../wiki/Projekt-File-öffnen)
-* Nullpunkt anfahren und Achsen 'nullen'
+* [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
 
 * Z-Nullpunkt automatisch mit Sensor ermitteln
 
