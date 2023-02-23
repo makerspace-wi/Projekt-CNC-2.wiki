@@ -1,1 +1,2 @@
-xx
+* Fräser manuell direkt über dem Werkstücknullpunkt positionieren - der Fräser muss nicht das Werkstück berühren
+* Alle Achsen NULLEN - z.B. mit mittlerer Maus-Taste oder in der Estlcam Kommandozeile mit Befehl 'Null' 
