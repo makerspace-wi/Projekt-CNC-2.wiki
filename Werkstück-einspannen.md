@@ -1,5 +1,5 @@
 ### Horizontales einspannen ###
-[Spannpratzen Set Teileliste](/blob/main/doc/Pratzen_Set.pdf)
+[Spannpratzen Set Teileliste](../blob/main/doc/Pratzen_Set.pdf)
 
 <img src="https://user-images.githubusercontent.com/42463588/129189024-b84dbb0b-0e3f-42d5-b601-a581d749caa9.jpg" width="300" border = "0" alt="Praz2"> <img src="https://user-images.githubusercontent.com/42463588/128347999-0ca39f10-766b-45a8-beaa-dbfe2bed5d88.jpg" width="300" border = "0" alt="Box_12">
 
