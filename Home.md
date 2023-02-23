@@ -11,20 +11,9 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
 * [Z-Achse nullen](../wiki/Z-Nullpunkt)
 * Absauge einschalten
-* Fräsvorgang starten
+* Fräsvorgang starten<br><br>
+* Fräse runter fahren (ausschalten)
 
-  
-## Fräse runter fahren (ausschalten)
-<ol>
-  <li>Referenzfahrt ausführen - es wird der Maschinennullpunkt ermittelt [Grundposition der Fräse]</li>
-  <li>Programm Estlcam CNC-Steuerung schließen</li>  
-  <li>PC herunterfahren</li>
-  <li>Computer-Maus ausschalten</li>
-  <li>Am Zugangsgerät abmelden</li> 
-  <li>Steckdosenleiste ausschalten</li>
-  <li>CNC zudecken mit grünem Tuch</li>
-  <li>Zubehör zurück in den ToolsLocker</li>
-</ol>
 
 * [Referenzfahrt ausführen](doc/Estlcam_Referenz.jpg)
   
