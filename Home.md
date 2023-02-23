@@ -77,14 +77,6 @@ __Achtung: Nicht vergessen die große ENTER-Taste (rechts/unten) der Fernsteueru
 
 __Achtung: Sollte die Fräse nicht mit der Tastatur bewegen lassen, bitte die NUM-Taste drücken (Pfeile werden aktivert).__
 
-
-
-  
-## Spindelgeschwindigkeit ##
-
-<img src="https://user-images.githubusercontent.com/42463588/129193501-23b1e0ee-7be5-4313-85db-652f2644a2e0.jpg" width="300" border = "0" alt="Spin_1" > <img src="https://user-images.githubusercontent.com/42463588/129193540-4cce49d8-bcd4-492c-9d8d-f17a5b66a61e.jpg" width="300" border = "0" alt="Spin_2" >
-  
-Die Spindelgeschwindigkeit wird direkt durch das Rändelrad am Fräsmotor eingestellt. Sie hängt ab vom zu bearbeiteten Material und dem genutzten Fräser.
   
 ![Fräserauswahl](/images/fraeser_verwendung_schaftfraeser.png)<br>
 [Schnittwerteberechnungen](doc/schnittwerte.pdf)
