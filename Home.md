@@ -1,4 +1,4 @@
-Welcome to the Projekt-CNC2-Holzfraese wiki!
+#### Welcome to the Projekt-CNC2-Holzfraese wiki!
 
 # Typischer Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
