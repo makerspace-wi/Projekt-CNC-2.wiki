@@ -4,10 +4,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
 * [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten--&--Einloggen)
 * [Programm CNC Controller V11 starten](../wiki/CNC-Controller-V11-starten)
-* Fräser montieren  
-  * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren
-  * passende Spannzange und Überwurfmutter aus der Zubehörbox entnehmen und in den Spindelmotor einsetzen (leicht andrehen) [Spannzangen](#Spannzangen)
-  * Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
+* [Fräser montieren](../wiki/Fräser-montieren)  
 * Werkstück auf Arbeitsfläche einspannen 
   * [horizontales Spannen](#Horizontales-einspannen)
   * [vertikales Spannen](#Vertikales-einspannen)
