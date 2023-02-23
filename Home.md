@@ -7,8 +7,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Fräser montieren](../wiki/Fräser-montieren)  
 * [Werkstück auf Arbeitsfläche einspannen](../wiki/Werkstück-einspannen)
 * [Spindelgeschwindigkeit einstellen](../wiki/Spindelgeschwindigkeit)
-
-* Projekt-File mit Estlcam CNC-Steuerung öffnen
+* [Projekt-File mit Estlcam CNC-Steuerung öffnen](../wiki/Projekt-File-öffnen)
 
 * Nullpunkt anfahren und Achsen 'nullen'
     * Fräser manuell direkt über dem Werkstücknullpunkt positionieren - der Fräser muss nicht das Werkstück berühren
