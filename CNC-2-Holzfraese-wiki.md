@@ -2,7 +2,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 
 # Typischer Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
-* [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten-&-Einloggen)
+* [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten--&--Einloggen)
 * Programm CNC Controller V11 starten
    * [Programm starten](#Estlcams-CNC-Controller-V11-starten)
 * Fräser montieren  
