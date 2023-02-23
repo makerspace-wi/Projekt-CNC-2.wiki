@@ -1,4 +1,3 @@
-# Werkstück einspannen #
 ### Horizontales einspannen ###
 [Spannpratzen Set Teileliste](doc/Pratzen_Set.pdf)
 
