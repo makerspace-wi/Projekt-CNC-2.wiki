@@ -9,9 +9,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Spindelgeschwindigkeit einstellen](../wiki/Spindelgeschwindigkeit)
 * [Projekt-File mit Estlcam CNC-Steuerung öffnen](../wiki/Projekt-File-öffnen)
 * [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
-
-
-
+* [Z-Achse nullen](../wiki/Z-Nullpunkt)
 * Absauge einschalten
 * Fräsvorgang starten
 
