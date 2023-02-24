@@ -14,8 +14,9 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * Fräsvorgang starten<br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
  
-![Fräserauswahl](/images/fraeser_verwendung_schaftfraeser.png)<br>
-[Schnittwerteberechnungen](doc/schnittwerte.pdf)
+[Fräserauswahl](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/tree/main/images/fraeser_verwendung_schaftfraeser.png)<br>
+
+[Schnittwerteberechnungen](../blob/main/doc/schnittwerte.pdf)
 
 ## Weiterführende Dokumentationen
 
