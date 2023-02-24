@@ -13,22 +13,9 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * Absauge einschalten
 * Fräsvorgang starten<br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
-
-
-* [Referenzfahrt ausführen](doc/Estlcam_Referenz.jpg)
   
 ----
   
-
-  
-
-### Funktionserklärungen ###
-[Achspositionen](/doc/Estlcam_Achsen_Pos.jpg)<br>
-[Kommandozeile nutzen](doc/Estlcam_Kommandozeile.jpg)<br>
-[CNC-File öffnen](doc/Estlcam_CNC_Code.jpg)<br>
-[Werkzeuglängenmessung](doc/Estlcam_Laengenmessung.jpg)<br>
-[Referenzfahrt](doc/Estlcam_Referenz.jpg)<br>
-
 Nach laden der CNC-File: [G-Code & Werkstückdarstellung](doc/Estlcam_Codeanzeige.jpg)
 
 # Datenträger einstecken {Laufwerk E}#
