@@ -13,34 +13,9 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * Absauge einschalten
 * Fräsvorgang starten<br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
-  
-----
-  
-Nach laden der CNC-File: [G-Code & Werkstückdarstellung](doc/Estlcam_Codeanzeige.jpg)
-
-# Datenträger einstecken {Laufwerk E}#
-<img src="https://user-images.githubusercontent.com/42463588/128076473-a8692cfa-2d47-4370-b53b-c83a559315cd.jpg" width="300" border = "0" alt="Box_10">
-
-Auf dem USB-Stick befindet sich die zu verarbeitende CNC-File. Wurde das Objekt mit Fusion360 designed und dem integrierten CAM-Prozessor der G-Code berechnet, hat die File die Endung .nc (z.B. 'Werkstueck.nc')
-
-# Fräsmotor mit Fernsteuerung bewegen und Fräser montieren #
-
-
-<img src="https://user-images.githubusercontent.com/42470750/203064244-56e8c240-c14f-400e-87f5-74218547eb0c.jpg" width="400" border = "0" alt="Box_17">
-
-__Achtung: Nicht vergessen die große ENTER-Taste (rechts/unten) der Fernsteuerung zu drücken! Sie baut dann die Verbindung mit dem Mini-Computer auf.__
-
-
-<img src="https://user-images.githubusercontent.com/42470750/203064278-7623f243-93f4-43d8-97d8-dd209a1b41d5.jpg" width="400" border = "0" alt="Box_18">
-
-__Achtung: Sollte die Fräse nicht mit der Tastatur bewegen lassen, bitte die NUM-Taste drücken (Pfeile werden aktivert).__
-
-  
+ 
 ![Fräserauswahl](/images/fraeser_verwendung_schaftfraeser.png)<br>
 [Schnittwerteberechnungen](doc/schnittwerte.pdf)
-
-  
-
 
 ## Weiterführende Dokumentationen
 
