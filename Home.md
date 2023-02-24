@@ -11,7 +11,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
 * [Z-Achse nullen](../wiki/Z-Nullpunkt)
 * Absauge einschalten
-* [Fräsvorgang starten](../wiki/Starte Fräsjob) <br><br>
+* [Fräsvorgang starten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Starte-Fr%C3%A4sjob) <br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
 
 ## Weiterführende Dokumentationen
