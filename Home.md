@@ -21,7 +21,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 
 [Rampa Muffen Einbau](../blob/main/doc/RampaMuffen%20Einbau.pdf)
 
-[Schaltbilder CNC-Steuerung](../blob/main/doc/CNC_SteuerungGRBL_SSR_V2.pdf)
+[Schaltbilder CNC-Steuerung](../blob/main/doc/Schaltplan/CNC_SteuerungGRBL_SSR_V2.pdf)
 
 [Zeichnung Riemenschutz](../blob/main/doc/Riemenschutz%20Zeichnung%20v2.pdf)
 
