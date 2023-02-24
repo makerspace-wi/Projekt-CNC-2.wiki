@@ -14,11 +14,9 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * Fräsvorgang starten<br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
  
-[Fräserauswahl](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/tree/main/images/fraeser_verwendung_schaftfraeser.png)<br>
-
-[Schnittwerteberechnungen](../blob/main/doc/schnittwerte.pdf)
 
 ## Weiterführende Dokumentationen
+[Fräserauswahl](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/tree/main/images/fraeser_verwendung_schaftfraeser.png)<br>
 
 [Rampa Muffen Einbau](../blob/main/doc/RampaMuffen%20Einbau.pdf)
 
