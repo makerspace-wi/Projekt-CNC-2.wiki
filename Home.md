@@ -10,7 +10,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Projekt-File mit Estlcam CNC-Steuerung öffnen](../wiki/Projekt-File-öffnen)
 * [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
 * [Z-Achse nullen](../wiki/Z-Nullpunkt)
-* [Absauge einschalten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Absauge-einschalten)
+* [Absauge einschalten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Absauge)
 * [Fräsvorgang starten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Starte-Fr%C3%A4sjob) <br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
 
