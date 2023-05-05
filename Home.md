@@ -1,11 +1,6 @@
 Welcome to the Projekt-CNC2-Holzfraese wiki!
 <br><br>
-# Hilfreiche Kurzerklärungen von Christian Knüll, dem Erfinder von Estlcam
-  * [ESTLCam Craskurs](https://www.youtube.com/watch?v=od0ZFGGbvX8)
-  * [Manuelle Konturenerkennung](https://www.youtube.com/watch?v=1x3rO7cl8eM)
-  * [Die Hilfefunktionen](https://www.youtube.com/watch?v=3ujPAEB8xeg)
-  * [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
-  * [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
+* [Hilfreiche Kurzerklärungen von Christian Knüll, dem Erfinder von Estlcam](../wiki/Kurzerklärungen)
 <br><br>
 # Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
