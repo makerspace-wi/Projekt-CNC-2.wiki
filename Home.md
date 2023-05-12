@@ -8,7 +8,6 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
   - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
   - [Werkzeugliste, Listenanscht](https://www.youtube.com/watch?v=hAuFUJFVQ4M)
 
-<br><br>
 # Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
 * [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten--&--Einloggen)
