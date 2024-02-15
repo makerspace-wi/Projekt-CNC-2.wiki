@@ -9,6 +9,6 @@ Dort dann das Programm &nbsp;<i>CNC Controller V12</i> &nbsp; mit Doppelklick st
 Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
 Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger darüber positioniert.
 
-<img src="https://user-images.githubusercontent.com/42470750/203062942-5aad268b-3a6c-4efd-95e9-3add23fc373e.jpg" width="400" border = "0" alt="Box_16">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/5a2f33c7-a976-4ad2-875f-b17e774412ee.jpg" width="400" border = "0" alt="Box_16">
 
 Sollten 4 roten Kreise am unteren linken Rand des Fensters erscheinen, wurde das einloggen vergessen. (Die Steuerung ist aus!!!)
