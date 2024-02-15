@@ -1,5 +1,5 @@
 # Einschalten
-__Tastatur, Fernbedienung und Computer-Maus (eingeschaltet) auf Brett bereit legen.__
+__Tastatur, Fernbedienung und Computer-Maus (eingeschalten) auf Brett bereit legen.__
 
 Hinter der Fräse befindet sich eine Steckdosenleiste mit Schalter - mit diesem Schalter einschalten:
 
