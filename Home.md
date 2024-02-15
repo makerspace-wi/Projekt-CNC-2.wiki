@@ -8,7 +8,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
   - [Punktsammelfunktionen / Automatik / Schnittpunkte und Kreismittelpunkte...](https://www.youtube.com/watch?v=O0xtEga1tz8)
   - [Auswählen, Gruppieren und Sperren](https://www.youtube.com/watch?v=wan1u1ivtWE)
   
-  - (weitere aus der YOUTUBE Seite von Christian Knüll)
+  - [weitere auf der YOUTUBE Seite von Christian Knüll](https://www.youtube.com/@ChristianKnuell)
 
 # Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
