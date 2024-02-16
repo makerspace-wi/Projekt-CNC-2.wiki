@@ -1,6 +1,6 @@
 Zwischenzeitlich sollte der Mini-PC hochgefahren sein und den 'Desktop' zeigen.<br>
   
-<img src="https://user-images.githubusercontent.com/42463588/128076185-05e76ea6-103b-4e6b-ade6-b90337c380f4.JPG" width="200" border = "0" alt="Box_9">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/6c02ff68-b271-47b5-bbf4-04c83b265fba.JPG" width="200" border = "0" alt="Box_9">
 
 Dort dann das Programm &nbsp;<i>CNC Controller V12</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:
 <br><br>
