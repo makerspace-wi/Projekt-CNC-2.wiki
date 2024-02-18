@@ -11,7 +11,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 
 # Fräsprojekt Ablauf
 * [Zubehör Box aus ToolsLocker holen](../wiki/Toolslocker)
-* [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten--&--Einloggen)<br>
+* [Fräse einschalten und mit RFID-Chip anmelden](../wiki/Einschalten--&--Einloggen)<br><br>
 * [CNC Controller V12 starten](../wiki/CNC-Controller-V12-starten)
 * [Fräser montieren](../wiki/Fräser-montieren)  
 * [Werkstück auf Arbeitsfläche einspannen](../wiki/Werkstück-einspannen)
@@ -20,7 +20,7 @@ Welcome to the Projekt-CNC2-Holzfraese wiki!
 * [Nullpunkt anfahren und Achsen 'nullen'](../wiki/Nullpunkt-&-Achsen-nullen)
 * [Z-Achse nullen](../wiki/Z-Nullpunkt)
 * [Absauge einschalten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Absauge)
-* [Fräsvorgang starten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Starte-Fr%C3%A4sjob) <br>
+* [Fräsvorgang starten](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/wiki/Starte-Fr%C3%A4sjob) <br><br>
 * [Fräse runter fahren (ausschalten)](../wiki/Fräse-runter-fahren)
 
 ## Weiterführende Dokumentationen
