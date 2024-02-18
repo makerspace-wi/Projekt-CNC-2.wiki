@@ -1,12 +1,13 @@
-  * Fräsmotor mittels Fernsteuerung, Maus oder Direkteingabe an eine geeignete Position fahren
+  * Fräsmotor mittels NUMPAD, Maus (Pfeile auf Bildschirm) in gewünschte Position fahren
 
-<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/a96d91d3-11f6-4d0b-bf4f-17ef15629679.jpg" width="400" border = "0" alt="Box_17">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/376fbffd-10e9-4e21-ad40-74bb35b80480.jpg" width="100" border = "0" alt="Box_17">
 
-__Achtung: Nicht vergessen die große ENTER-Taste (rechts/unten) der Fernsteuerung zu drücken!<br>Sie baut dann die Verbindung mit dem Mini-Computer auf.__
+__Achtung: Am NUMPAD die NumLock-Taste drücken bis Tastatur Symbol rot leuchtet!<br>Sie ist jetzt aktiviert.__
 
 <img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/97b9e55f-c252-4308-8592-831a9d14a3b3.jpg" width="400" border = "0" alt="Box_18">
 
-__Achtung: Sollte die Fräse nicht mit der Tastatur bewegen lassen, bitte die NUM-Taste drücken (Pfeile werden aktivert).__
+__Achtung: Das Bild zeigt wie die Tasten des NUMPAD belegt sind.__
+  (Ausführlich Beschreibung siehe: !!! Keine Änderungen vornehmen!!!)
 
   * passende Spannzange und Überwurfmutter aus der Zubehörbox entnehmen und in den Spindelmotor einsetzen (leicht andrehen) 
   * Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
