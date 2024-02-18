@@ -1,1 +1,2 @@
-<img width="600" src="https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Screenshot%202023-02-24%20172649.png">
+  * Das Auführen des Codes mit dem rote Pfeil starten<br>
+   <img width="600" src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/b8f846f6-3115-4a08-a161-241a1da1c6be.jpg"><br>
