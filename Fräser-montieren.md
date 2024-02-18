@@ -8,7 +8,7 @@ __Achtung: Am NUMPAD die NumLock-Taste drücken bis Tastatur Symbol rot leuchtet
 
 __Achtung: Das Bild zeigt wie die Tasten des NUMPAD belegt sind.__<br>
   [Beschreibung NUMPAD + Maus](https://www.youtube.com/watch?v=sXvNqufWKvA)<br>
-__!!!Keine Änderungen vornehmen!!!
+__!!!Keine Änderungen vornehmen!!!__<br>
 
   * passende Spannzange und Überwurfmutter aus der Zubehörbox entnehmen und in den Spindelmotor einsetzen (leicht andrehen) 
   * Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
