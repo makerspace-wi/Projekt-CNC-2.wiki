@@ -7,7 +7,10 @@ __Achtung: Am NUMPAD die NumLock-Taste drücken bis Tastatur Symbol rot leuchtet
 <img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/97b9e55f-c252-4308-8592-831a9d14a3b3.jpg" width="400" border = "0" alt="Box_18">
 
 __Achtung: Das Bild zeigt wie die Tasten des NUMPAD belegt sind.__<br>
-  (Ausführlich Beschreibung siehe: [Tastenbelegung NUMPAD + Maus](https://www.youtube.com/watch?v=sXvNqufWKvA)<br>!!! Keine Änderungen vornehmen!!!)
+  [Tastenbelegung NUMPAD + Maus](https://www.youtube.com/watch?v=sXvNqufWKvA)<br>
+<font color="red">
+	!!!Keine Änderungen vornehmen!!!
+</font>
 
   * passende Spannzange und Überwurfmutter aus der Zubehörbox entnehmen und in den Spindelmotor einsetzen (leicht andrehen) 
   * Fräser tief genug einsetzen und dann mit den beiden Schraubenschlüssel die Überwurfmutter spannen
