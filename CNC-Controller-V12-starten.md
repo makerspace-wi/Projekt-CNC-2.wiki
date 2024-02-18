@@ -1,10 +1,10 @@
 Zwischenzeitlich sollte der Mini-PC hochgefahren sein und den 'Desktop' zeigen.<br>
   
-<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/854af033-25c5-4000-b7aa-7c84cca0e168.JPG" width="200" border = "0" alt="Box_9">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/50f4cf56-a39c-45ae-82f0-46481b52c971.JPG" width="200" border = "0" alt="Box_9">
 
 Dort dann das Programm &nbsp;<i>Estlcam V12 CNC</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:
 <br><br>
-<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/07aa82a6-8214-4668-a8b8-12a37f531f90.jpg" width="400" border = "0" alt="Box_11">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/854af033-25c5-4000-b7aa-7c84cca0e168.jpg" width="400" border = "0" alt="Box_11">
 
 Die X-, Y- und Z-Position des Fräsmotors kann per Fernsteuerung, als auch per Mausklick auf die blauen Richtungspfeile gesteuert werden.<br>
 Jedes Feld und jede Funktion wird ausführlich erklärt, wenn man den Mauszeiger darüber positioniert.
