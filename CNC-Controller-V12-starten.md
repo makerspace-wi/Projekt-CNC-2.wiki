@@ -1,6 +1,6 @@
 Zwischenzeitlich sollte der Mini-PC hochgefahren sein und den 'Desktop' zeigen.<br>
   
-<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/6c02ff68-b271-47b5-bbf4-04c83b265fba.JPG" width="200" border = "0" alt="Box_9">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/854af033-25c5-4000-b7aa-7c84cca0e168.JPG" width="200" border = "0" alt="Box_9">
 
 Dort dann das Programm &nbsp;<i>Estlcam V12 CNC</i> &nbsp; mit Doppelklick starten - du erhältst folgenden Startbildschirm:
 <br><br>
