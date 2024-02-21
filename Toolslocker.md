@@ -12,4 +12,4 @@ Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ei
 
 Bitte immer sicherstellen, dass nach der Arbeit alles - komplett - zurückgestellt wird.
 
-<img src="https://user-images.githubusercontent.com/42463588/129173707-4acb66d5-490d-45fb-bf54-a5bc99593962.jpg" width="300" border = "0" alt="ToolsLockerbox">
+<img src="https://github.com/makerspace-wi/Projekt-CNC-2/assets/42470750/0f394d64-7b1e-42a0-b693-83c928881037.jpg" width="300" border = "0" alt="ToolsLockerbox">
