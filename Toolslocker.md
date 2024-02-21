@@ -1,7 +1,7 @@
 Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ein Zubehörbehälter für die CNC2, bestehend aus: 
 * Computer Maus
 * Tastatur
-* NUMPAD (Fernsteuerung)
+* NUMPAD (Fernsteuerung) {V12}
 * Werkzeughöhensensor (Platine mit rotem Kabel und Stecker)
 * 3 Schraubenschlüssel 15er & 17er (Werkzeugwechsel) & 10er (Befestigungsschrauben)
 * 44teiliges Sorotec Stufenspannpratzenset M6 für 6er Nut ([Spann Pratzen Set Teileliste](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Pratzen_Set.pdf))
