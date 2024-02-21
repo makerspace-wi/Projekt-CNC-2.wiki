@@ -6,7 +6,7 @@ Im ToolsLocker Fach "CNC-Zubehör" (Freischaltung erforderlich) befindet sich ei
 * 3 Schraubenschlüssel 15er & 17er (Werkzeugwechsel) & 10er (Befestigungsschrauben)
 * 44teiliges Sorotec Stufenspannpratzenset M6 für 6er Nut ([Spann Pratzen Set Teileliste](https://github.com/makerspace-wi/Projekt-CNC2-Holzfraese/blob/main/doc/Pratzen_Set.pdf))
 * Pinsel 
-* 6 x Überwurfmutter (Montiert audf den Spannzangen)
+* 6 x Überwurfmutter (Montiert auf den Spannzangen)
 * Spannzangenset (1 x 3mm, 1 x 3,175mm, 2 x 4mm, 1 x 5mm, 2 x 6mm, 1 x 8mm)
 * Anleitung für den Spänesauger
 
